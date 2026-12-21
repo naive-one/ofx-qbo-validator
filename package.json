@@ -1,0 +1,32 @@
+{
+  "name": "ofx-qbo-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to validate OFX 1.02, QuickBooks Web Connect (.qbo), and Quicken (.qfx) bank statement files for OL-221/OL-222 XML issues, missing INTU.BID, duplicate FITIDs, and LEDGERBAL mismatches.",
+  "type": "module",
+  "bin": {
+    "ofx-qbo-validator": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/validator.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/validator.test.mjs"
+  },
+  "keywords": [
+    "ofx",
+    "qbo",
+    "qfx",
+    "quickbooks",
+    "xero",
+    "bank-statement",
+    "accounting",
+    "reconciliation",
+    "ol-221",
+    "intu-bid"
+  ],
+  "homepage": "https://cleanofx.com",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
