@@ -1,0 +1,9 @@
+site_name: ofx-qbo-validator
+site_description: Zero-dependency validator & technical reference for OFX 1.02, QuickBooks Web Connect (.qbo), and Quicken (.qfx) bank statement files.
+site_url: https://ofx-qbo-validator.readthedocs.io/
+repo_url: https://github.com/naive-one/ofx-qbo-validator
+repo_name: naive-one/ofx-qbo-validator
+nav:
+  - Overview: index.md
+  - Fixing QuickBooks OL-221 & INTU.BID: quickbooks-ol-221.md
+  - Integer-Cent Reconciliation: reconciliation.md
