@@ -52,3 +52,10 @@ if (!result.ok) {
 ## License
 
 MIT
+
+## Documentation & Technical References
+
+- **Full Documentation (Read the Docs)**: https://ofx-qbo-validator.readthedocs.io/en/latest/
+- **Credit Card & Bank Statement OFX Sign Guide**: https://cleanofx.blogspot.com/2026/12/how-to-convert-credit-card-and-bank.html
+- **OFX 1.02 & QuickBooks `.qbo` Pre-Import Checklist**: https://telegra.ph/OFX-102--QuickBooks-QBO-Checklist-Fixing-OL-221-INTUBID-FITID--Balance-Mismatches-12-22
+- **Interactive Payee SGML Escaper Demo**: https://codepen.io/naive-one/pen/KwmOVJV
