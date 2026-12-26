@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OFX &amp; QBO Validator — QuickBooks OL-221, INTU.BID, FITID &amp; Balance Preflight</title>
+  <meta name="description" content="Zero-dependency MIT CLI, Node.js library, and stdio MCP server for validating OFX 1.02, QuickBooks Web Connect (.qbo), and Quicken (.qfx) files before accounting import.">
+  <style>body{font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111827}a{color:#1d4ed8}code{background:#f3f4f6;padding:2px 6px;border-radius:4px}</style>
+</head>
+<body>
+  <h1>OFX &amp; QBO Validator (MIT CLI &amp; MCP Server)</h1>
+  <p>Deterministic validator for <code>OFX 1.02</code>, QuickBooks Web Connect (<code>.qbo</code>), and Quicken (<code>.qfx</code>) files—catching unescaped <code>&amp;</code> entities (<code>OL-221</code> / <code>OL-222</code>), missing <code>&lt;INTU.BID&gt;</code>, duplicate <code>&lt;FITID&gt;</code>, and integer-cent <code>LEDGERBAL</code> mismatches. Built alongside <a href="https://cleanofx.com/">CleanOFX Bank Statement PDF to OFX Converter</a>.</p>
+  <h2>Accounting Statement Converters &amp; Guides</h2>
+  <ul>
+    <li><a href="https://cleanofx.com/bank-statement-pdf-to-qbo">Convert Bank Statement PDF to QuickBooks QBO</a></li>
+    <li><a href="https://cleanofx.com/bank-statement-pdf-to-qfx">Convert Bank Statement PDF to Quicken QFX</a></li>
+    <li><a href="https://cleanofx.com/convert-pdf-to-qif">Convert Bank Statement PDF to QIF</a></li>
+    <li><a href="https://cleanofx.com/credit-card-statement-to-excel">Credit Card Statement PDF to Excel (.xlsx)</a></li>
+    <li><a href="https://cleanofx.com/brokerage-statement-to-csv">Brokerage Statement PDF to CSV &amp; Excel</a></li>
+    <li><a href="https://cleanofx.com/import-pdf-bank-statement-to-xero">Import PDF Bank Statement to Xero (OFX)</a></li>
+    <li><a href="https://cleanofx.com/csv-to-qbo">Free Browser-Local CSV to QBO Converter</a></li>
+  </ul>
+  <h2>Source &amp; Companion Technical Notes</h2>
+  <ul>
+    <li><a href="https://github.com/naive-one/ofx-qbo-validator">GitHub Repository (MIT CLI &amp; MCP)</a></li>
+    <li><a href="https://ofx-qbo-validator.readthedocs.io/en/latest/">Read the Docs Reference</a></li>
+    <li><a href="https://cleanofx.blogspot.com/2026/12/how-to-convert-credit-card-and-bank.html">Blogger Sign &amp; Reconciliation Guide</a></li>
+    <li><a href="https://cleanofx.hashnode.dev/integer-cent-reconciliation-for-bank-statement-pdfs-fixing-sign-balance-errors-in-ofx-qbo-exports">Hashnode Integer-Cent Reconciliation Deep Dive</a></li>
+    <li><a href="https://telegra.ph/OFX-102--QuickBooks-QBO-Checklist-Fixing-OL-221-INTUBID-FITID--Balance-Mismatches-12-22">Telegraph Pre-Import Checklist</a></li>
+  </ul>
+</body>
+</html>
