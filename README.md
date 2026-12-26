@@ -49,6 +49,8 @@ if (!result.ok) {
 - Need to convert a **bank or credit card PDF statement** with exact integer-cent `Opening + Deposits - Withdrawals = Closing` verification and zero file storage? Try [CleanOFX Bank Statement PDF to OFX / QBO Converter](https://cleanofx.com/).
 - Already have a bank **CSV export** and need a QuickBooks `.qbo` file with valid `INTU.BID` presets, escaped SGML payees, and deterministic `FITID`s? Use the free 100% browser-local [CleanOFX CSV to QBO Converter](https://cleanofx.com/csv-to-qbo).
 
+- **Website Launches Directory**: https://websitelaunches.com/site/cleanofx.com
+
 ## License
 
 MIT
