@@ -77,5 +77,6 @@ Run this repository directly as a zero-dependency stdio MCP server for Claude De
 - **Credit Card & Bank Statement OFX Sign Guide**: https://cleanofx.blogspot.com/2026/12/how-to-convert-credit-card-and-bank.html
 - **Integer-Cent Reconciliation Deep Dive (Hashnode)**: https://cleanofx.hashnode.dev/integer-cent-reconciliation-for-bank-statement-pdfs-fixing-sign-balance-errors-in-ofx-qbo-exports
 - **OFX 1.02 & QuickBooks `.qbo` Pre-Import Checklist**: https://telegra.ph/OFX-102--QuickBooks-QBO-Checklist-Fixing-OL-221-INTUBID-FITID--Balance-Mismatches-12-22
-- **Additional CleanOFX Converters**: [PDF to QIF](https://cleanofx.com/convert-pdf-to-qif) · [Credit Card Statement to Excel](https://cleanofx.com/credit-card-statement-to-excel) · [Brokerage Statement to CSV](https://cleanofx.com/brokerage-statement-to-csv)
+- **OFX 1.02 vs. 2.2 XML & European Semicolon CSV Guide (Mataroa)**: https://cleanofx.mataroa.blog/blog/ofx-102-sgml-vs-ofx-22-xml-handling-european-semicolon-bank-csvs-exact-cent-audits/
+- **Additional CleanOFX Converters**: [Bank Statement PDF to Excel (.xlsx)](https://cleanofx.com/bank-statement-pdf-to-excel) · [CSV to OFX (1.02 & 2.2 XML)](https://cleanofx.com/csv-to-ofx) · [PDF to QIF](https://cleanofx.com/convert-pdf-to-qif) · [Credit Card Statement to Excel](https://cleanofx.com/credit-card-statement-to-excel) · [Brokerage Statement to CSV](https://cleanofx.com/brokerage-statement-to-csv)
 - **Interactive Payee SGML Escaper Demo**: https://codepen.io/naive-one/pen/KwmOVJV
